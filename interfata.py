@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from stocare import get_question
+from api import get_question
 from logica import pregateste_intrebari, SesiuneQuiz
 from intrebari_custom import init_creaza_quiz_dani, init_quizurile_mele_dani
 from clasament import init_clasament_cosmin, salveaza_scor
