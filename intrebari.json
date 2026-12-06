@@ -1,0 +1,149 @@
+[
+    {
+        "autor": "dani",
+        "titlu": "a",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "a"
+                },
+                "correctAnswer": "a",
+                "incorrectAnswers": [
+                    "a",
+                    "a",
+                    "a"
+                ]
+            },
+            {
+                "question": {
+                    "text": "a"
+                },
+                "correctAnswer": "aa",
+                "incorrectAnswers": [
+                    "a",
+                    "a",
+                    "a"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "z",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "xx"
+                },
+                "correctAnswer": "x",
+                "incorrectAnswers": [
+                    "x",
+                    "x",
+                    "x"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "xxx",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "x"
+                },
+                "correctAnswer": "xx",
+                "incorrectAnswers": [
+                    "xx",
+                    "x",
+                    "x"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "cxz",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "cxz"
+                },
+                "correctAnswer": "cxz",
+                "incorrectAnswers": [
+                    "cxz",
+                    "xcz",
+                    "cxz"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "xzc",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "zxc"
+                },
+                "correctAnswer": "zxczxc",
+                "incorrectAnswers": [
+                    "zxc",
+                    "zxc",
+                    "zxc"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "zxc",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "zxc"
+                },
+                "correctAnswer": "zxc",
+                "incorrectAnswers": [
+                    "zxc",
+                    "zxczxc",
+                    "zxc"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "zxc",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "zxczxc"
+                },
+                "correctAnswer": "zxc",
+                "incorrectAnswers": [
+                    "zxc",
+                    "zxc",
+                    "zxc"
+                ]
+            }
+        ]
+    },
+    {
+        "autor": "dani",
+        "titlu": "zxc",
+        "intrebari": [
+            {
+                "question": {
+                    "text": "zxc"
+                },
+                "correctAnswer": "zxc",
+                "incorrectAnswers": [
+                    "zxc",
+                    "zxcz",
+                    "xc"
+                ]
+            }
+        ]
+    }
+]

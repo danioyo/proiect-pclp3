@@ -1,0 +1,17 @@
+[
+    {
+        "nume": "dani",
+        "scor": 1,
+        "categorie": "science"
+    },
+    {
+        "nume": "dani",
+        "scor": 1,
+        "categorie": "science"
+    },
+    {
+        "nume": "dani",
+        "scor": 0,
+        "categorie": "history"
+    }
+]
