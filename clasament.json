@@ -1,17 +1,278 @@
 [
     {
+        "nume": "Andrei",
+        "scor": 5,
+        "categorie": "science",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 5,
+        "categorie": "geography",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 5,
+        "categorie": "history",
+        "dificultate": "medium"
+    },
+    {
         "nume": "dani",
-        "scor": 1,
-        "categorie": "science"
+        "scor": 5,
+        "categorie": "music",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "dani",
+        "scor": 5,
+        "categorie": "science",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Elena",
+        "scor": 5,
+        "categorie": "history",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Ioana",
+        "scor": 5,
+        "categorie": "music",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Maria",
+        "scor": 5,
+        "categorie": "history",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Vlad",
+        "scor": 5,
+        "categorie": "geography",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Vlad",
+        "scor": 5,
+        "categorie": "geography",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 4,
+        "categorie": "music",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 4,
+        "categorie": "music",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 4,
+        "categorie": "science",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 4,
+        "categorie": "geography",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 4,
+        "categorie": "geography",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 4,
+        "categorie": "history",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 4,
+        "categorie": "science",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 4,
+        "categorie": "science",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "dani",
+        "scor": 4,
+        "categorie": "science",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Ioana",
+        "scor": 4,
+        "categorie": "music",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Ioana",
+        "scor": 4,
+        "categorie": "music",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Maria",
+        "scor": 4,
+        "categorie": "geography",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Maria",
+        "scor": 4,
+        "categorie": "history",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Vlad",
+        "scor": 4,
+        "categorie": "geography",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 3,
+        "categorie": "geography",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 3,
+        "categorie": "history",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 3,
+        "categorie": "science",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 3,
+        "categorie": "history",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 3,
+        "categorie": "music",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "dani",
+        "scor": 3,
+        "categorie": "geography",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "dani",
+        "scor": 3,
+        "categorie": "history",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "dani",
+        "scor": 3,
+        "categorie": "music",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "dani",
+        "scor": 3,
+        "categorie": "music",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Elena",
+        "scor": 3,
+        "categorie": "music",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Maria",
+        "scor": 3,
+        "categorie": "science",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Mihai",
+        "scor": 3,
+        "categorie": "science",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Andrei",
+        "scor": 2,
+        "categorie": "history",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 2,
+        "categorie": "music",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Cosmin",
+        "scor": 2,
+        "categorie": "science",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "dani",
+        "scor": 2,
+        "categorie": "geography",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "dani",
+        "scor": 2,
+        "categorie": "history",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Elena",
+        "scor": 2,
+        "categorie": "geography",
+        "dificultate": "medium"
+    },
+    {
+        "nume": "Elena",
+        "scor": 2,
+        "categorie": "science",
+        "dificultate": "easy"
+    },
+    {
+        "nume": "Ioana",
+        "scor": 2,
+        "categorie": "science",
+        "dificultate": "hard"
+    },
+    {
+        "nume": "Vlad",
+        "scor": 2,
+        "categorie": "history",
+        "dificultate": "easy"
     },
     {
         "nume": "dani",
         "scor": 1,
-        "categorie": "science"
-    },
-    {
-        "nume": "dani",
-        "scor": 0,
-        "categorie": "history"
+        "categorie": "science",
+        "dificultate": "hard"
     }
 ]
